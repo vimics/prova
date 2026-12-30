@@ -19,7 +19,7 @@ export const LOOKS: Record<Tag, { name: string; color: number; roughness: number
   tumor: { name: 'Tumor', color: 0x9c5c2c, roughness: 0.6, metalness: 0, opacity: 1, reflect: 0 },
   metal: { name: 'Metal', color: 0xb9c0c8, roughness: 0.32, metalness: 0.75, opacity: 1, reflect: 1 },
   'resin-white': { name: 'Resin, white', color: 0xf7f7f4, roughness: 0.5, metalness: 0, opacity: 1, reflect: 0 },
-  'resin-clear': { name: 'Resin, clear', color: 0xdcecf0, roughness: 0.15, metalness: 0, opacity: 0.45, reflect: 0.6 },
+  'resin-clear': { name: 'Resin, clear', color: 0x5fb4d6, roughness: 0.15, metalness: 0, opacity: 0.7, reflect: 0.6 },
   screw: { name: 'Screw', color: 0x1f3a6e, roughness: 0.35, metalness: 0.6, opacity: 1, reflect: 1 },
 };
 const FACES: Record<string, Vec3> = { z: [0, 0, 1], '-z': [0, 0, -1], x: [1, 0, 0], '-x': [-1, 0, 0], y: [0, 1, 0], '-y': [0, -1, 0] };

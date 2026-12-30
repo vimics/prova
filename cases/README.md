@@ -23,7 +23,7 @@ Rename each file on your computer before uploading: `<name>.<tag>.stl`
 | `tumor` | Rust brown |
 | `metal` | Metal grey |
 | `resin-white` | White |
-| `resin-clear` | Clear, like a surgical guide |
+| `resin-clear` | See-through blue, like a surgical guide |
 | `screw` | Dark blue |
 
 Examples: `Amputated Tibia.bone.stl`, `Osteosarcoma.tumor.stl`, `ITAP.metal.stl`, `Cutting guide.resin-clear.stl`, `Screw 1.screw.stl`
